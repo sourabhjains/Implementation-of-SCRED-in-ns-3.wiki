@@ -2,5 +2,6 @@
 ## Weekly Progress 
 ###Week1 (September 15-21, 2016)
 - Completed the setting up a github repo for this project.
-- learnt basic on github, how to clone, push,check status, commit etc.  
+- Installed Mercurial, Git on  ubuntu 16.04 O.S.
+- learnt basics on github, taught by our course instructor, how to clone, push,check status, commit etc.  
 - Uploaded ns-3 source code to the github repo.
