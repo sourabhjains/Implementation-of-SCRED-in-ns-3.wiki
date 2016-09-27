@@ -6,6 +6,6 @@
 - learnt basics on Github, taught by our course instructor, how to clone, push,check status, commit etc.  
 - Uploaded ns-3 source code to the GitHub repository.
 
-###Week1 (September 22-28, 2016)
+###Week2 (September 22-28, 2016)
 - Read the SCRED research paper.
 - Consulted the course instructor to design the architecture.
