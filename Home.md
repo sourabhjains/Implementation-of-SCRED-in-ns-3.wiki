@@ -9,3 +9,8 @@
 ###Week2 (September 22-28, 2016)
 - Read the SCRED research paper.
 - Consulted the course instructor to design the architecture.
+
+
+###Week2 (October 29-05, 2016)
+- Checked and reviewed how SCRED is implemented in ns-2.35.
+- Generated sudo-code to implement SCRED in ns-3.
