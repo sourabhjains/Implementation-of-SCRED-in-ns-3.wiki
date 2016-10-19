@@ -14,3 +14,14 @@
 ###Week3 (October 29-05, 2016)
 - Checked and reviewed how SCRED is implemented in ns-2.35.
 - Generated sudo-code to implement SCRED in ns-3.
+
+###Week4 (October 06-12, 2016)
+- Implemented the source code of SCRED in ns-3
+- Added getter, setter for class variables.
+- Added separate method to calculate m_maxP
+
+###Week5 (October 13-19, 2016)
+- Added example to test SCRED.
+- Updated example as per suggestion.
+
+###week6 (October 20-26, 2016)
