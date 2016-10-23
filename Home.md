@@ -25,5 +25,5 @@
 - Updated example as per suggestion.
 
 ###week6 (October 20-26, 2016)
--- Updated red-vs-scred.cc and red-queue-disc.cc as per discussion.
--- New Example added.
+- Updated red-vs-scred.cc and red-queue-disc.cc as per discussion.
+- New Example added.
