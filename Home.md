@@ -27,3 +27,6 @@
 ###week6 (October 20-26, 2016)
 - Updated red-vs-scred.cc and red-queue-disc.cc as per discussion.
 - New Example added.
+
+###week7 (October 27-2, 2016)
+-  Updated red.rst.
