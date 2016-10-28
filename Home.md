@@ -30,3 +30,4 @@
 
 ###week7 (October 27-2, 2016)
 -  Updated red.rst.
+-  Added test suite for SCRED
