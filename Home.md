@@ -11,7 +11,7 @@
 - Consulted the course instructor to design the architecture.
 
 
-###Week3 (October 29-05, 2016)
+###Week3 (September 29- October 05, 2016)
 - Checked and reviewed how SCRED is implemented in ns-2.35.
 - Generated sudo-code to implement SCRED in ns-3.
 
@@ -28,7 +28,7 @@
 - Updated red-vs-scred.cc and red-queue-disc.cc as per discussion.
 - New Example added.
 
-###week7 (October 27-2, 2016)
+###week7 (October 27- November 2, 2016)
 -  Updated red.rst.
 -  Added test suite for SCRED
 
