@@ -1,4 +1,4 @@
-#This is a wiki for assignment #FP3 in CS822
+#This is a wiki for assignment #GP3 in CS822
 ## Weekly Progress 
 ###Week 1 (September 15 - 21, 2016)
 - Completed the setting up a GitHub repo for this project.
