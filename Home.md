@@ -38,12 +38,12 @@ Successfully completed the implementation of SCRED in ns-3.
 
 ####List of files modified:
 
--src/traffic-control/model/red-queue-disc.cc
--src/traffic-control/model/red-queue-disc.h
--src/traffic-control/examples/wscript
--src/traffic-control/doc/red.rst
--src/traffic-control/test/red-queue-disc-test-suite.cc
+- src/traffic-control/model/red-queue-disc.cc
+- src/traffic-control/model/red-queue-disc.h
+- src/traffic-control/examples/wscript
+- src/traffic-control/doc/red.rst
+- src/traffic-control/test/red-queue-disc-test-suite.cc
 
 ####List of files newly added:
 
-src/traffic-control/examples/red-vs-scred.cc
+- src/traffic-control/examples/red-vs-scred.cc
