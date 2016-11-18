@@ -32,7 +32,7 @@
 -  Updated red.rst.
 -  Added test suite for SCRED
 
-###Summary
+##Summary
 
 Successfully completed the implementation of SCRED in ns-3.
 
