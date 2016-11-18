@@ -1,34 +1,34 @@
 #This is a wiki for assignment #FP3 in CS822
 ## Weekly Progress 
-###Week1 (September 15-21, 2016)
+###Week1 (September 15 - 21, 2016)
 - Completed the setting up a GitHub repo for this project.
 - Installed Mercurial, Git on  ubuntu 16.04 O.S.
 - learnt basics on Github, taught by our course instructor, how to clone, push,check status, commit etc.  
 - Uploaded ns-3 source code to the GitHub repository.
 
-###Week2 (September 22-28, 2016)
+###Week2 (September 22 - 28, 2016)
 - Read the SCRED research paper.
 - Consulted the course instructor to design the architecture.
 
 
-###Week3 (September 29- October 05, 2016)
+###Week3 (September 29 - October 05, 2016)
 - Checked and reviewed how SCRED is implemented in ns-2.35.
 - Generated sudo-code to implement SCRED in ns-3.
 
-###Week4 (October 06-12, 2016)
+###Week4 (October 06 - 12, 2016)
 - Implemented the source code of SCRED in ns-3
 - Added getter, setter for class variables.
 - Added separate method to calculate m_maxP
 
-###Week5 (October 13-19, 2016)
+###Week5 (October 13 - 19, 2016)
 - Added example to test SCRED.
 - Updated example as per suggestion.
 
-###week6 (October 20-26, 2016)
+###week6 (October 20 - 26, 2016)
 - Updated red-vs-scred.cc and red-queue-disc.cc as per discussion.
 - New Example added.
 
-###week7 (October 27- November 2, 2016)
+###week7 (October 27 - November 2, 2016)
 -  Updated red.rst.
 -  Added test suite for SCRED
 
