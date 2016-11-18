@@ -1,1 +1,1 @@
-Self-configuring RED.
+Self Configuring RED.
